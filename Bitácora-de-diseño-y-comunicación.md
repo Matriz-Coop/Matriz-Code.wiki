@@ -95,3 +95,16 @@ _"Es como tu pequeña guarida. El lugar a donde vuelves a sentirte seguro y a re
 
 
 
+----------------
+
+
+## **10 / Septiembre / 2024**
+
+Pasamos a otro concepto para la página de inicio, que sea más enfocado en la colectividad y el mutualismo; lo que es más central en el proyecto. 
+
+Esta es la primera visualización de lo que sería el siguiente proyecto: Matriz como organismo vivo. 
+<img width="815" alt="Captura de pantalla 2024-09-10 a la(s) 16 01 06" src="https://github.com/user-attachments/assets/c9555e37-b370-4a1c-b7a6-508647b50229">
+
+
+
+
