@@ -104,7 +104,7 @@ Pasamos a otro concepto para la página de inicio, que sea más enfocado en la c
 Esta es la primera visualización de lo que sería el siguiente proyecto: Matriz como organismo vivo. 
 <img width="815" alt="Captura de pantalla 2024-09-10 a la(s) 16 01 06" src="https://github.com/user-attachments/assets/c9555e37-b370-4a1c-b7a6-508647b50229">
 
+visualización final de esa serie
 
-
-
+![v1](https://github.com/user-attachments/assets/c7a514f6-656b-4543-b297-49bd3ed994be)
 
