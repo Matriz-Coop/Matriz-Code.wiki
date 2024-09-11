@@ -108,3 +108,15 @@ visualización final de esa serie
 
 ![v1](https://github.com/user-attachments/assets/c7a514f6-656b-4543-b297-49bd3ed994be)
 
+
+Visualizaciones para versión 'cabaña'
+
+![Pod](https://github.com/user-attachments/assets/7d5dac7e-a260-436a-9a18-04ac05b29c92)
+
+![Mesa](https://github.com/user-attachments/assets/7a682bdc-768c-4911-b9e7-fd4d5ee1487b)
+
+![Comunidad](https://github.com/user-attachments/assets/982dcfb8-1fe0-4714-b25a-fde4e9259d8f)
+
+
+
+
