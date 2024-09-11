@@ -32,6 +32,7 @@ Esta bitácora llevará un registro del proceso para conectar e implementar tecn
 Ahora falta hacer el front de la Dapp :)** 
 
 ![WhatsApp Image 2024-09-09 at 19 35 29](https://github.com/user-attachments/assets/b2919017-25e2-4653-be03-9f4783c98edc)
+-------------------------
 
 ## 10 /septiembre/2024
 
@@ -41,3 +42,11 @@ Ahora falta hacer el front de la Dapp :)**
 ![photo_2024-09-10 11 53 11](https://github.com/user-attachments/assets/799ab172-2e3a-430f-aeb2-4d1665207dc7)
 
 <img width="1324" alt="Captura de pantalla 2024-09-10 a la(s) 11 54 05 a m" src="https://github.com/user-attachments/assets/f7bcd344-6304-4490-94bf-ca3a91e897b6">
+
+
+-----------------------
+
+Segunda prueba: Desarrollo de plataforma para Mintear NFTs (con intención que sea lógica que controle las suscripciones e interfaces de Matriz)
+
+<img width="1439" alt="Captura de pantalla 2024-09-10 a la(s) 9 43 16 p m" src="https://github.com/user-attachments/assets/08a24bf2-9b8d-4b49-a95c-d64437a31286">
+
