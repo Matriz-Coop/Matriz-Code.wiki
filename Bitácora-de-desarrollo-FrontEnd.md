@@ -89,8 +89,6 @@ Después de pivotear un poco, decidimos simplificar el user experience del front
 
 ![WhatsApp Image 2024-09-12 at 13 04 54 (1)](https://github.com/user-attachments/assets/9086b934-7983-4158-aeba-abb7920b6ca2)
 
-![WhatsApp Image 2024-09-12 at 13 04 54 (1)](https://github.com/user-attachments/assets/b314ec1c-a1ca-4602-b5c7-171e80586fac)
-
 ![WhatsApp Image 2024-09-12 at 13 04 54 (2)](https://github.com/user-attachments/assets/23d89164-b266-4baf-984b-84475a5a9923)
 
 ![WhatsApp Image 2024-09-12 at 13 49 32](https://github.com/user-attachments/assets/37867de7-bd89-4896-aaf6-689270d122c8)
