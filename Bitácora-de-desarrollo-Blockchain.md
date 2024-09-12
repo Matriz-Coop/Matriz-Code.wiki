@@ -50,3 +50,15 @@ Segunda prueba: Desarrollo de plataforma para Mintear NFTs (con intención que s
 
 <img width="1439" alt="Captura de pantalla 2024-09-10 a la(s) 9 43 16 p m" src="https://github.com/user-attachments/assets/08a24bf2-9b8d-4b49-a95c-d64437a31286">
 
+
+
+-------------------------------------------------
+
+## 11 /septiembre/ 2024
+
+
+Se creó y desplegó en la red de Minato contrato inteligente ERC 721, con los tres tipos de membresía como NFT. 
+
+
+<img width="1440" alt="Captura de pantalla 2024-09-11 a la(s) 7 51 44 p m" src="https://github.com/user-attachments/assets/c9d6aad5-cd1c-46f6-9a0a-37cea6478a9c">
+ 
