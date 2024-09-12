@@ -75,5 +75,24 @@ Página Ajustes
 <img width="1439" alt="Captura de pantalla 2024-09-03 a la(s) 6 47 02 p m" src="https://github.com/user-attachments/assets/0810ccca-8c3e-403e-879f-c07694ff7c5b">
 
 
+---------
+
+## 12 / Septiembre / 2024
+
+Después de pivotear un poco, decidimos simplificar el user experience del front, buscando dar una sensación de 'realidad virtual' (que podríamos explorar a largo plazo). Aquí el primer saque de cada una de las páginas relevantes:
+
+![WhatsApp Image 2024-09-12 at 13 04 46](https://github.com/user-attachments/assets/9c967466-d0b6-4f6f-98af-dc37c21d7a8a)
+
+![WhatsApp Image 2024-09-12 at 13 04 52](https://github.com/user-attachments/assets/5acce863-db19-45f0-8f6b-b15a077ac0bf)
+
+![WhatsApp Image 2024-09-12 at 13 04 54](https://github.com/user-attachments/assets/5659c497-82ba-4ea8-b9a9-45eea9fd3c1b)
+
+![WhatsApp Image 2024-09-12 at 13 04 54 (1)](https://github.com/user-attachments/assets/9086b934-7983-4158-aeba-abb7920b6ca2)
+
+![WhatsApp Image 2024-09-12 at 13 04 54 (1)](https://github.com/user-attachments/assets/b314ec1c-a1ca-4602-b5c7-171e80586fac)
+
+![WhatsApp Image 2024-09-12 at 13 04 54 (2)](https://github.com/user-attachments/assets/23d89164-b266-4baf-984b-84475a5a9923)
+
+![WhatsApp Image 2024-09-12 at 13 49 32](https://github.com/user-attachments/assets/37867de7-bd89-4896-aaf6-689270d122c8)
 
 
