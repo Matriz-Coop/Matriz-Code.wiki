@@ -152,4 +152,10 @@ Llamada con Pluria para comparar su membresía de coworking con la conversación
 <img width="1440" alt="Captura de pantalla 2024-09-09 a la(s) 10 37 33" src="https://github.com/user-attachments/assets/d49eb1ac-72e5-4dde-8c7c-fe1b27c1953d">
 
 
+-------------------------
+## **12 / Septiembre / 2024**
+Primer acercamiento con Glyph para explorar si podemos usar su liquidity pool para prestamos y fondo de ahorro via Core
+
+<img width="1367" alt="Captura de pantalla 2024-09-12 a la(s) 21 34 48" src="https://github.com/user-attachments/assets/7715afa4-29ce-48f0-af1a-eb6d9e96a251">
+
 
